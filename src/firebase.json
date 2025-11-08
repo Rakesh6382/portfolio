@@ -1,0 +1,17 @@
+{
+  "hosting": {
+    "site": "portfolio-demo-86c22-cbdc7",
+    "public": "dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
